@@ -249,7 +249,7 @@ export function Contact({ onScrollTop, onOpenLogo }) {
               className="p-0.5 rounded hover:opacity-100 opacity-80 active:scale-90 transition-all cursor-pointer logo-anim"
             >
               <img
-                src="/images/logo.png"
+                src={`${import.meta.env.BASE_URL}images/logo.png`}
                 alt="Prathyaya MV Logo"
                 className="w-5 h-5 object-contain invert dark:invert-0"
               />

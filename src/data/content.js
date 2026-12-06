@@ -25,7 +25,7 @@ export const profileData = {
       title: "CORSET DRESS",
       subtitle: "Off-Shoulder Glossy Crimson Satin Gown",
       tag: "EVENINGWEAR",
-      src: "/images/hero/hero-corset.jpg",
+      src: `${import.meta.env.BASE_URL}images/hero/hero-corset.jpg`,
       alt: "Crimson satin corset gown front view on mannequin",
       projectId: "03"
     },
@@ -34,7 +34,7 @@ export const profileData = {
       title: "STRUCTURED JACKET",
       subtitle: "Notched Lapels & Sheer Balloon Sleeves",
       tag: "TAILORING",
-      src: "/images/hero/hero-jacket.jpg",
+      src: `${import.meta.env.BASE_URL}images/hero/hero-jacket.jpg`,
       alt: "Structured tailored blazer jacket with sheer balloon sleeves",
       projectId: "02"
     },
@@ -43,7 +43,7 @@ export const profileData = {
       title: "SHIRT DRESS",
       subtitle: "Oversized A-Line Silhouette · Golden Hour",
       tag: "EDITORIAL",
-      src: "/images/hero/hero-shirtdress.jpg",
+      src: `${import.meta.env.BASE_URL}images/hero/hero-shirtdress.jpg`,
       alt: "Oversized A-line shirt dress beach editorial photoshoot",
       projectId: "01"
     }
@@ -51,21 +51,21 @@ export const profileData = {
 
   heroPolaroids: [
     {
-      src: "/images/hero/hero-corset.jpg",
+      src: `${import.meta.env.BASE_URL}images/hero/hero-corset.jpg`,
       caption: "Corset Gown // Final drape",
       alt: "Crimson satin corset gown front view on mannequin",
       rotation: "-3deg",
       tapeColor: "sticky-pink",
     },
     {
-      src: "/images/hero/hero-jacket.jpg",
+      src: `${import.meta.env.BASE_URL}images/hero/hero-jacket.jpg`,
       caption: "Plum Jacket // Sheer balloon sleeve",
       alt: "Structured tailored blazer jacket with sheer balloon sleeves",
       rotation: "2.5deg",
       tapeColor: "sticky-sky",
     },
     {
-      src: "/images/hero/hero-shirtdress.jpg",
+      src: `${import.meta.env.BASE_URL}images/hero/hero-shirtdress.jpg`,
       caption: "A-Line Shirt Dress // Beach Editorial",
       alt: "Oversized A-line shirt dress beach editorial photoshoot",
       rotation: "-2deg",
@@ -82,7 +82,7 @@ export const profileData = {
 
   aboutPolaroids: [
     {
-      src: "/images/about/portrait.jpg",
+      src: `${import.meta.env.BASE_URL}images/about/portrait.jpg`,
       caption: "Prathyaya M V · NIFT",
       alt: "Portrait of Prathyaya M V",
       rotation: "-2.5deg",
@@ -191,7 +191,7 @@ export const projectsData = [
     folderTabColor: "charcoal",
     folderTextColor: "cream",
     badge: "Garment Construction",
-    thumbnail: "/images/shirt-dress/thumbnail.jpg",
+    thumbnail: `${import.meta.env.BASE_URL}images/shirt-dress/thumbnail.jpg`,
     thumbnailAlt: "Oversized A-line shirt dress beach editorial thumbnail",
     overview: "This shirt dress features a relaxed and oversized A-line silhouette with a loose, flowing fit and a wide flared hem. It has a classic shirt collar with a collar stand and a full-length centre-front button placket with contrasting dark buttons. The dress has three-quarter-length sleeves with cuffs that can be rolled up for a casual look. It has no defined waist, allowing the fabric to fall freely from the upper body, creating a comfortable and elegant appearance. The overall style is minimal, contemporary, comfortable, and effortlessly casual, with a clean shirt-inspired design and soft flowing volume.",
     meta: {
@@ -233,7 +233,7 @@ export const projectsData = [
         type: "final",
         title: "Final Output — Beach Editorial 01",
         caption: "Full front silhouette on location at the beach during golden hour, highlighting the fluid A-line drape",
-        src: "/images/shirt-dress/final-01.jpg",
+        src: `${import.meta.env.BASE_URL}images/shirt-dress/final-01.jpg`,
         aspect: "4:5",
         alt: "Beach editorial full front shot of oversized black A-line shirt dress"
       },
@@ -241,7 +241,7 @@ export const projectsData = [
         type: "final",
         title: "Final Output — Beach Editorial 02",
         caption: "Sunset side profile showing the flared hem volume, collar stand, and relaxed roll-up cuff sleeves",
-        src: "/images/shirt-dress/final-02.jpg",
+        src: `${import.meta.env.BASE_URL}images/shirt-dress/final-02.jpg`,
         aspect: "4:5",
         alt: "Beach editorial sunset profile shot of shirt dress by the ocean"
       },
@@ -249,7 +249,7 @@ export const projectsData = [
         type: "reference",
         title: "E-Commerce Reference — Front View",
         caption: "Original design inspiration: Relaxed oversized A-line silhouette with classic shirt collar, full placket, and flared hem",
-        src: "/images/shirt-dress/reference-front.png",
+        src: `${import.meta.env.BASE_URL}images/shirt-dress/reference-front.png`,
         aspect: "3:4",
         alt: "Shirt dress e-commerce reference front view"
       },
@@ -257,7 +257,7 @@ export const projectsData = [
         type: "reference",
         title: "E-Commerce Reference — Back View",
         caption: "Reference study: Back yoke, ease distribution, and flowing flared volume",
-        src: "/images/shirt-dress/reference-back.png",
+        src: `${import.meta.env.BASE_URL}images/shirt-dress/reference-back.png`,
         aspect: "3:4",
         alt: "Shirt dress e-commerce reference back view"
       }
@@ -275,7 +275,7 @@ export const projectsData = [
     folderTabColor: "mustard",
     folderTextColor: "ink",
     badge: "Garment Construction",
-    thumbnail: "/images/jacket/thumbnail.jpg",
+    thumbnail: `${import.meta.env.BASE_URL}images/jacket/thumbnail.jpg`,
     thumbnailAlt: "Structured blazer jacket with sheer balloon sleeves thumbnail",
     overview: "This jacket features a relaxed, slightly oversized silhouette with a structured blazer-inspired design. It has wide notched lapels, a deep V-shaped front opening, and a double-button front closure. The jacket has long balloon-style sleeves with contrasting sheer upper sleeves and fuller fabric sections towards the cuffs. It has a slightly flared body with a longer length extending below the hip, creating a contemporary and casual look. Overall, the jacket combines tailored blazer elements with relaxed proportions and contrasting sleeve details, giving it a modern and stylish appearance.",
     meta: {
@@ -327,7 +327,7 @@ export const projectsData = [
         type: "final",
         title: "Final Output — Front View",
         caption: "Structured mauve jacket with sheer pink balloon sleeves, double-button closure, and matching tailored trousers",
-        src: "/images/jacket/final-01.jpg",
+        src: `${import.meta.env.BASE_URL}images/jacket/final-01.jpg`,
         aspect: "3:4",
         alt: "Structured blazer jacket front view on model showing notched lapels and sheer sleeves"
       },
@@ -335,7 +335,7 @@ export const projectsData = [
         type: "final",
         title: "Final Output — Back View",
         caption: "Back tailoring profile showing sheer contrast shoulder panels and elongated flared hemline",
-        src: "/images/jacket/final-02.jpg",
+        src: `${import.meta.env.BASE_URL}images/jacket/final-02.jpg`,
         aspect: "3:4",
         alt: "Structured blazer jacket back view showing panel construction and silhouette"
       },
@@ -343,7 +343,7 @@ export const projectsData = [
         type: "reference",
         title: "E-Commerce Reference — Front View",
         caption: "Original design reference: Relaxed tailored blazer silhouette with sheer contrast balloon sleeves and notched lapels",
-        src: "/images/jacket/reference-front.png",
+        src: `${import.meta.env.BASE_URL}images/jacket/reference-front.png`,
         aspect: "3:4",
         alt: "Reference blazer jacket front view"
       },
@@ -351,7 +351,7 @@ export const projectsData = [
         type: "reference",
         title: "E-Commerce Reference — Back View",
         caption: "Reference study: Back tailoring panels, contrasting sleeve volume, and elongated flared hem",
-        src: "/images/jacket/reference-back.png",
+        src: `${import.meta.env.BASE_URL}images/jacket/reference-back.png`,
         aspect: "3:4",
         alt: "Reference blazer jacket back view"
       }
@@ -369,7 +369,7 @@ export const projectsData = [
     folderTabColor: "charcoal",
     folderTextColor: "cream",
     badge: "Garment Construction",
-    thumbnail: "/images/corset-dress/thumbnail.jpg",
+    thumbnail: `${import.meta.env.BASE_URL}images/corset-dress/thumbnail.jpg`,
     thumbnailAlt: "Crimson satin corset gown thumbnail",
     overview: "This gown features an elegant off-shoulder, fitted bodice with a structured corset-like appearance and a dramatic, voluminous skirt. The design includes large puffed balloon sleeves that add a statement element to the silhouette. The waist is fitted to create a defined shape, while the skirt flows outward into a full-length, floor-sweeping A-line silhouette with generous gathers and volume. The back features a lace-up corset closure and an open-back design, adding a romantic and sophisticated detail. Made in a glossy satin-like fabric, the gown has a luxurious finish and is styled as a dramatic, feminine, and glamorous evening or occasion wear garment.",
     meta: {
@@ -421,7 +421,7 @@ export const projectsData = [
         type: "final",
         title: "Final Output — Front View",
         caption: "Dramatic off-shoulder silhouette with structured bodice and voluminous balloon sleeves",
-        src: "/images/corset-dress/final-front.jpg",
+        src: `${import.meta.env.BASE_URL}images/corset-dress/final-front.jpg`,
         aspect: "4:5",
         alt: "Crimson glossy satin off-shoulder corset gown front full view on model"
       },
@@ -429,7 +429,7 @@ export const projectsData = [
         type: "final",
         title: "Final Output — Back Lace-Up View",
         caption: "Open-back detail with lace-up corset closure, gathered waistline, and floor-sweeping skirt",
-        src: "/images/corset-dress/final-back.jpg",
+        src: `${import.meta.env.BASE_URL}images/corset-dress/final-back.jpg`,
         aspect: "4:5",
         alt: "Crimson glossy satin corset gown back view showing lace-up corset and sweeping train"
       },
@@ -437,7 +437,7 @@ export const projectsData = [
         type: "reference",
         title: "E-Commerce Reference — Front View",
         caption: "Design reference study: Off-shoulder sweetheart neckline, structured corset bodice, and voluminous ballgown skirt",
-        src: "/images/corset-dress/reference-front.jpg",
+        src: `${import.meta.env.BASE_URL}images/corset-dress/reference-front.jpg`,
         aspect: "9:16",
         alt: "Reference corset ballgown front view"
       },
@@ -445,7 +445,7 @@ export const projectsData = [
         type: "reference",
         title: "E-Commerce Reference — Back View",
         caption: "Design reference study: Open-back lace-up corsetry, gathered waist ease, and dramatic sleeve ribbons",
-        src: "/images/corset-dress/reference-back.jpg",
+        src: `${import.meta.env.BASE_URL}images/corset-dress/reference-back.jpg`,
         aspect: "9:16",
         alt: "Reference corset ballgown back view"
       }
@@ -463,7 +463,7 @@ export const projectsData = [
     folderTabColor: "mustard",
     folderTextColor: "ink",
     badge: "2D CAD & Production",
-    thumbnail: "/images/optitex/thumbnail.jpg",
+    thumbnail: `${import.meta.env.BASE_URL}images/optitex/thumbnail.jpg`,
     thumbnailAlt: "Optitex 2D CAD marker and pattern thumbnail",
     overview: "Comprehensive digital apparel production project utilizing Optitex 2D CAD. Built foundation master block patterns for a men's tailored shirt, executed 5-size grading across standard commercial sizing (S through XXL), and generated automated marker plans achieving 84.91% fabric utilization efficiency.",
     focusTags: [
@@ -526,7 +526,7 @@ export const projectsData = [
         type: "garment",
         title: "Garment Prototype",
         caption: "Dark tailored button-down shirt on hanger",
-        src: "/images/optitex/garment-shirt.png",
+        src: `${import.meta.env.BASE_URL}images/optitex/garment-shirt.png`,
         aspect: "3:4",
         alt: "Dark button-down shirt on hanger"
       },
@@ -534,7 +534,7 @@ export const projectsData = [
         type: "spec",
         title: "Measurement Specification Slide",
         caption: "Original Optitex measurement chart and tolerance specifications",
-        src: "/images/optitex/measurement-chart.png",
+        src: `${import.meta.env.BASE_URL}images/optitex/measurement-chart.png`,
         aspect: "4:3",
         alt: "Optitex shirt measurement chart slide"
       },
@@ -542,7 +542,7 @@ export const projectsData = [
         type: "cad",
         title: "Digital Block Patterns (Base Size M)",
         caption: "Optitex PDS workspace showing digitized front, back, yoke, sleeve, and collar",
-        src: "/images/optitex/digital-block-patterns.png",
+        src: `${import.meta.env.BASE_URL}images/optitex/digital-block-patterns.png`,
         aspect: "4:3",
         alt: "Digital block patterns in Optitex Base Size M"
       },
@@ -550,7 +550,7 @@ export const projectsData = [
         type: "cad",
         title: "Graded Pattern Nest (S–XXL)",
         caption: "Color-coded multi-size nested pattern overlay showing graded increments",
-        src: "/images/optitex/graded-patterns.png",
+        src: `${import.meta.env.BASE_URL}images/optitex/graded-patterns.png`,
         aspect: "4:3",
         alt: "Multi-size graded patterns in Optitex S to XXL"
       },
@@ -558,7 +558,7 @@ export const projectsData = [
         type: "marker",
         title: "Marker Order — Sizes Info",
         caption: "Sizes S, M, L, XL, XXL with bundle counts — Order for Marker Making dialog",
-        src: "/images/optitex/marker-plan-01.png",
+        src: `${import.meta.env.BASE_URL}images/optitex/marker-plan-01.png`,
         aspect: "16:9",
         alt: "Optitex marker Sizes Info dialog showing S M L XL XXL bundles"
       },
@@ -566,7 +566,7 @@ export const projectsData = [
         type: "marker",
         title: "Marker Order — Pieces Info",
         caption: "114 pieces breakdown: collar, back bodice, sleeve, cuff, placket components",
-        src: "/images/optitex/marker-plan-02.jpg",
+        src: `${import.meta.env.BASE_URL}images/optitex/marker-plan-02.jpg`,
         aspect: "16:9",
         alt: "Optitex marker Pieces Info dialog showing 114 pattern pieces"
       },
@@ -574,7 +574,7 @@ export const projectsData = [
         type: "marker",
         title: "Efficiency Summary Bar",
         caption: "Total:114  Placed:114  Efficiency:84.91%  Width:110cm  Length:9m 16.22cm",
-        src: "/images/optitex/marker-efficiency-bar.png",
+        src: `${import.meta.env.BASE_URL}images/optitex/marker-efficiency-bar.png`,
         aspect: "21:9",
         alt: "Optitex marker efficiency summary bar 84.91%"
       },
@@ -582,7 +582,7 @@ export const projectsData = [
         type: "marker",
         title: "Final Optimized Marker Layout",
         caption: "Full marker layout: 114 pieces placed, 9m 16.22cm length, 84.91% efficiency",
-        src: "/images/optitex/marker-final.jpg",
+        src: `${import.meta.env.BASE_URL}images/optitex/marker-final.jpg`,
         aspect: "21:9",
         alt: "Optitex final marker layout showing 84.91% efficiency"
       }
@@ -600,7 +600,7 @@ export const projectsData = [
     folderTabColor: "charcoal",
     folderTextColor: "cream",
     badge: "Hardware & IoT",
-    thumbnail: "/images/iot/thumbnail.jpg",
+    thumbnail: `${import.meta.env.BASE_URL}images/iot/thumbnail.jpg`,
     thumbnailAlt: "Arduino automatic liquid filling prototype thumbnail",
     overview: "An automatic liquid filling system for industrial applications using an Arduino board. It automates filling containers, reducing manual effort, spillage, and inconsistency. A DC motor controls liquid flow while a servo motor operates the valve mechanism. The Arduino starts the filling and stops the flow once the required level or time is reached. It is suited to food, beverage, and pharmaceutical industries.",
     components: [
@@ -661,7 +661,7 @@ export const projectsData = [
         type: "circuit",
         title: "Arduino Circuit Schematic",
         caption: "Wiring schematic showing Arduino Uno, HC-SR04 sensor, servo, DC pump, and power distribution (dark background)",
-        src: "/images/iot/circuit-diagram.jpg",
+        src: `${import.meta.env.BASE_URL}images/iot/circuit-diagram.jpg`,
         aspect: "16:9",
         alt: "Arduino automatic liquid filling circuit schematic diagram"
       },
@@ -669,7 +669,7 @@ export const projectsData = [
         type: "prototype",
         title: "Physical Working Prototype",
         caption: "Breadboard setup, fluid reservoir, sensor alignment, and active filling nozzle",
-        src: "/images/iot/prototype.jpg",
+        src: `${import.meta.env.BASE_URL}images/iot/prototype.jpg`,
         aspect: "3:2",
         alt: "Working prototype physical setup of Arduino liquid filling system"
       }
@@ -687,7 +687,7 @@ export const projectsData = [
     folderTabColor: "mustard",
     folderTextColor: "ink",
     badge: "Editorial & Publication",
-    thumbnail: "/images/magazine/thumbnail-cover.jpg",
+    thumbnail: `${import.meta.env.BASE_URL}images/magazine/thumbnail-cover.jpg`,
     thumbnailAlt: "Sabyasachi editorial magazine thumbnail",
     overview: "A comprehensive publication and editorial design project analyzing and honoring the heritage couture of the House of Sabyasachi. Incorporating rigorous primary and secondary fashion journalism, typographic hierarchy, editorial grid layouts, and archival photo curation.",
     meta: {
@@ -754,7 +754,7 @@ export const projectsData = [
         type: "cover",
         title: "Magazine Cover",
         caption: "SABYASACHI by PRATHYAYA — Editorial Cover Spread",
-        src: "/images/magazine/cover.jpg",
+        src: `${import.meta.env.BASE_URL}images/magazine/cover.jpg`,
         aspect: "4:5",
         alt: "Sabyasachi magazine cover editorial spread"
       },
@@ -762,7 +762,7 @@ export const projectsData = [
         type: "spread",
         title: "Book Overview Spread",
         caption: "SPD publication overview with USPs, target audience, and key editorial features",
-        src: "/images/magazine/spread-book-info.jpg",
+        src: `${import.meta.env.BASE_URL}images/magazine/spread-book-info.jpg`,
         aspect: "4:3",
         alt: "Sabyasachi magazine book info and overview spread"
       },
@@ -770,7 +770,7 @@ export const projectsData = [
         type: "spread",
         title: "The Legacy Spread",
         caption: "The Legacy of Sabyasachi: A Journey Through Time (1999–Present Timeline Spread)",
-        src: "/images/magazine/spread-legacy.jpg",
+        src: `${import.meta.env.BASE_URL}images/magazine/spread-legacy.jpg`,
         aspect: "16:9",
         alt: "The Legacy of Sabyasachi timeline editorial spread"
       },
@@ -778,7 +778,7 @@ export const projectsData = [
         type: "spread",
         title: "Womenswear Editorial Spread",
         caption: "Womenswear Couture Spread: Typographic pacing and A/B/C/D image grid",
-        src: "/images/magazine/spread-womenswear.jpg",
+        src: `${import.meta.env.BASE_URL}images/magazine/spread-womenswear.jpg`,
         aspect: "16:9",
         alt: "Sabyasachi womenswear editorial spread"
       },
@@ -786,7 +786,7 @@ export const projectsData = [
         type: "process",
         title: "Design Process & Spreads",
         caption: "SPD to final book research workflow diagram",
-        src: "/images/magazine/design-process.jpg",
+        src: `${import.meta.env.BASE_URL}images/magazine/design-process.jpg`,
         aspect: "16:9",
         alt: "Magazine design process research sheet"
       },
@@ -794,7 +794,7 @@ export const projectsData = [
         type: "specimen",
         title: "Typographic Architecture",
         caption: "Type specimen sheet: Libre Baskerville & Minion Pro hierarchy",
-        src: "/images/magazine/typography.jpg",
+        src: `${import.meta.env.BASE_URL}images/magazine/typography.jpg`,
         aspect: "16:9",
         alt: "Typographic specimen analysis sheet"
       }
@@ -812,7 +812,7 @@ export const projectsData = [
     folderTabColor: "mustard",
     folderTextColor: "ink",
     badge: "3D CAD & Simulation",
-    thumbnail: "/images/clo3d/thumbnail.jpg",
+    thumbnail: `${import.meta.env.BASE_URL}images/clo3d/thumbnail.jpg`,
     thumbnailAlt: "CLO 3D virtual simulation of burgundy halter-neck evening gown with thigh slit",
     overview: "End-to-end 3D digital garment development and virtual prototyping in CLO 3D. Starting from design conceptualisation and front-and-back fashion flat illustrations, 2D pattern pieces were drafted, refined, virtually sewn, and simulated on a 3D avatar using Double Knit Rib fabric properties to evaluate fit, drape, open-back contour, and slit alignment.",
     meta: {
@@ -881,7 +881,7 @@ export const projectsData = [
         type: "final",
         title: "Final Garment Visualisation — Front View",
         caption: "3D rendered front view showing halter neckline, contoured torso fit, and thigh-high side slit",
-        src: "/images/clo3d/render-front.jpg",
+        src: `${import.meta.env.BASE_URL}images/clo3d/render-front.jpg`,
         aspect: "3:4",
         alt: "CLO 3D front view render of burgundy halter-neck gown with side slit"
       },
@@ -889,7 +889,7 @@ export const projectsData = [
         type: "final",
         title: "Final Garment Visualisation — Side Profile",
         caption: "Side profile render highlighting body-skimming posture, halter strap line, and floor-length drape",
-        src: "/images/clo3d/render-side.jpg",
+        src: `${import.meta.env.BASE_URL}images/clo3d/render-side.jpg`,
         aspect: "3:4",
         alt: "CLO 3D side profile render of burgundy halter-neck gown"
       },
@@ -897,7 +897,7 @@ export const projectsData = [
         type: "final",
         title: "Final Garment Visualisation — Back View",
         caption: "Back view render showcasing the low open back, neckband closure, and flared floor hem",
-        src: "/images/clo3d/render-back.jpg",
+        src: `${import.meta.env.BASE_URL}images/clo3d/render-back.jpg`,
         aspect: "3:4",
         alt: "CLO 3D back view render of open-back halter gown"
       },
@@ -905,7 +905,7 @@ export const projectsData = [
         type: "simulation",
         title: "CLO 3D Simulation Workspace",
         caption: "Split 3D avatar drape & 2D pattern workspace with Double Knit Rib material properties in Object Browser",
-        src: "/images/clo3d/workspace-simulation.jpg",
+        src: `${import.meta.env.BASE_URL}images/clo3d/workspace-simulation.jpg`,
         aspect: "16:9",
         alt: "CLO 3D workspace showing 3D simulation, 2D pattern window, and fabric properties"
       },
@@ -913,7 +913,7 @@ export const projectsData = [
         type: "cad",
         title: "2D Pattern Development & Refinement",
         caption: "CLO 3D 2D pattern pieces: collar band, halter front bodice, low-cut back bodice, and slit skirt panels",
-        src: "/images/clo3d/pattern-2d.jpg",
+        src: `${import.meta.env.BASE_URL}images/clo3d/pattern-2d.jpg`,
         aspect: "4:5",
         alt: "2D pattern layout in CLO 3D with notches and skirt slit line"
       },
@@ -921,7 +921,7 @@ export const projectsData = [
         type: "illustration",
         title: "Fashion Illustration — Front & Back Views",
         caption: "Initial flat garment illustration detailing the halter neckline, V-waist seam, open back, and side slit",
-        src: "/images/clo3d/illustration-flat.jpg",
+        src: `${import.meta.env.BASE_URL}images/clo3d/illustration-flat.jpg`,
         aspect: "3:4",
         fit: "contain",
         alt: "Fashion flat illustration of halter-neck gown front and back views"

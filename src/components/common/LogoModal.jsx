@@ -62,7 +62,7 @@ export function LogoModal({ isOpen, onClose }) {
               className="w-48 h-48 sm:w-56 sm:h-56 flex items-center justify-center p-3 mb-5"
             >
               <img
-                src="/images/logo.png"
+                src={`${import.meta.env.BASE_URL}images/logo.png`}
                 alt="Prathyaya MV Brand Monogram"
                 className="w-full h-full object-contain invert dark:invert-0 drop-shadow-sm"
               />

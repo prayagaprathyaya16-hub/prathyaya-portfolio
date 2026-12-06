@@ -37,7 +37,7 @@ export function Navigation({
             className="p-1 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 active:scale-90 transition-all duration-200 cursor-pointer logo-anim shrink-0"
           >
             <img
-              src="/images/logo.png"
+              src={`${import.meta.env.BASE_URL}images/logo.png`}
               alt="Prathyaya MV Logo"
               className="w-8 h-8 sm:w-9 sm:h-9 object-contain invert dark:invert-0"
             />
