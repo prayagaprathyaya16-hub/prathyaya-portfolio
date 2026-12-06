@@ -4,6 +4,7 @@ import { Menu, X, Sun, Moon } from 'lucide-react';
 export function Navigation({
   activeSection = 'home',
   onNavigate,
+  onOpenLogo,
   theme = 'light',
   onToggleTheme
 }) {
@@ -26,24 +27,35 @@ export function Navigation({
       <div className="max-w-7xl mx-auto px-3.5 sm:px-6 md:px-8 h-16 flex items-center justify-between">
         
         {/* Left Side: Brand Logo & Status */}
-        <div className="flex items-center gap-3 sm:gap-4">
+        <div className="flex items-center gap-2 sm:gap-2.5">
+          {/* Clickable Logo Mark (pops up enlarged logo modal) */}
           <button
+            type="button"
+            onClick={onOpenLogo}
+            aria-label="Open Prathyaya MV Logo Pop-up"
+            title="Click to view logo"
+            className="p-1 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-900 active:scale-90 transition-all duration-200 cursor-pointer logo-anim shrink-0"
+          >
+            <img
+              src="/images/logo.png"
+              alt="Prathyaya MV Logo"
+              className="w-8 h-8 sm:w-9 sm:h-9 object-contain invert dark:invert-0"
+            />
+          </button>
+
+          {/* Brand Name Button (navigates home) */}
+          <button
+            type="button"
             onClick={() => handleItemClick('home')}
-            className="flex items-center gap-2.5 sm:gap-3 group text-left cursor-pointer logo-anim"
+            className="flex flex-col text-left cursor-pointer group"
             aria-label="Prathyaya MV Home"
           >
-            {/* Minimal Square Monogram */}
-            <div className="w-8 h-8 rounded-md bg-zinc-900 dark:bg-white text-white dark:text-zinc-900 flex items-center justify-center font-bold text-sm tracking-tight transition-transform group-hover:scale-105 shrink-0">
-              P
-            </div>
-            <div className="flex flex-col">
-              <span className="font-semibold text-xs sm:text-sm tracking-tight text-zinc-900 dark:text-white leading-tight">
-                PRATHYAYA MV
-              </span>
-              <span className="font-mono text-[9px] sm:text-[10px] text-zinc-500 dark:text-zinc-400 tracking-wider uppercase truncate max-w-[130px] sm:max-w-none">
-                Fashion Technologist · NIFT
-              </span>
-            </div>
+            <span className="font-semibold text-xs sm:text-sm tracking-tight text-zinc-900 dark:text-white leading-tight group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+              PRATHYAYA MV
+            </span>
+            <span className="font-mono text-[9px] sm:text-[10px] text-zinc-500 dark:text-zinc-400 tracking-wider uppercase truncate max-w-[130px] sm:max-w-none">
+              Fashion Technologist · NIFT
+            </span>
           </button>
         </div>
 

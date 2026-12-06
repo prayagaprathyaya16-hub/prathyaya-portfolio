@@ -12,7 +12,7 @@ import {
 } from 'lucide-react';
 import { profileData } from '../../data/content';
 
-export function Contact({ onScrollTop }) {
+export function Contact({ onScrollTop, onOpenLogo }) {
   const { socialLinks } = profileData;
 
   const [formData, setFormData] = useState({
@@ -198,21 +198,28 @@ export function Contact({ onScrollTop }) {
               </p>
             </div>
 
-            {/* Just Icons Only — centered and glowing */}
+            {/* Just Icons Only — centered, glowing, with subtle hover tooltip badge */}
             <div className="flex flex-wrap items-center justify-center gap-3.5 pt-1">
-              {socialLinks.map((link, idx) => (
-                <a
-                  key={idx}
-                  href={link.url}
-                  target={link.isDownload ? '_self' : '_blank'}
-                  rel="noopener noreferrer"
-                  title={link.name}
-                  aria-label={link.name}
-                  className={`w-12 h-12 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/80 flex items-center justify-center text-zinc-700 dark:text-zinc-300 direct-contact-icon ${getGlowClass(link.icon)} cursor-pointer`}
-                >
-                  {getSocialIcon(link.icon)}
-                </a>
-              ))}
+              {socialLinks.map((link, idx) => {
+                const isMailOrDownload = link.isDownload || link.url.startsWith('mailto:');
+                return (
+                  <div key={idx} className="relative group">
+                    <a
+                      href={link.url}
+                      target={isMailOrDownload ? '_self' : '_blank'}
+                      rel={isMailOrDownload ? undefined : 'noopener noreferrer'}
+                      title={link.name}
+                      aria-label={link.name}
+                      className={`w-12 h-12 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-zinc-900/80 flex items-center justify-center text-zinc-700 dark:text-zinc-300 direct-contact-icon ${getGlowClass(link.icon)} cursor-pointer`}
+                    >
+                      {getSocialIcon(link.icon)}
+                    </a>
+                    <span className="pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md border border-zinc-200 dark:border-zinc-800 bg-zinc-950 dark:bg-white px-2.5 py-1 font-mono text-[10px] font-medium text-white dark:text-zinc-950 opacity-0 group-hover:opacity-100 translate-y-1 group-hover:translate-y-0 transition-all duration-150 shadow-sm z-20">
+                      {link.name}
+                    </span>
+                  </div>
+                );
+              })}
             </div>
 
             {/* Quick Availability Badge */}
@@ -233,7 +240,22 @@ export function Contact({ onScrollTop }) {
 
         {/* Minimal Footer */}
         <div className="pt-12 border-t border-zinc-200 dark:border-zinc-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-zinc-500 dark:text-zinc-400">
-          <p>© {new Date().getFullYear()} PRATHYAYA MV · ALL RIGHTS RESERVED</p>
+          <div className="flex items-center gap-2.5">
+            <button
+              type="button"
+              onClick={onOpenLogo}
+              aria-label="Open Prathyaya MV Logo Pop-up"
+              title="Click to view logo"
+              className="p-0.5 rounded hover:opacity-100 opacity-80 active:scale-90 transition-all cursor-pointer logo-anim"
+            >
+              <img
+                src="/images/logo.png"
+                alt="Prathyaya MV Logo"
+                className="w-5 h-5 object-contain invert dark:invert-0"
+              />
+            </button>
+            <p>© {new Date().getFullYear()} PRATHYAYA MV · ALL RIGHTS RESERVED</p>
+          </div>
 
           <button
             onClick={onScrollTop}

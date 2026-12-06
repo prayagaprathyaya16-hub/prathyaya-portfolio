@@ -368,6 +368,7 @@ export function CaseStudyModal({
                         src={item.src}
                         alt={item.alt || item.title}
                         aspect={item.aspect || '4:5'}
+                        fit={item.fit || 'cover'}
                         imgClassName="group-hover:scale-103 transition-transform duration-500"
                       />
                       <div className="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/60 text-white backdrop-blur-md flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">

@@ -5,11 +5,13 @@ import About from './components/sections/About';
 import Works from './components/sections/Works';
 import Contact from './components/sections/Contact';
 import CaseStudyModal from './components/sections/CaseStudyModal';
+import LogoModal from './components/common/LogoModal';
 import { projectsData } from './data/content';
 
 export function App() {
   const [activeSection, setActiveSection] = useState('home');
   const [selectedProject, setSelectedProject] = useState(null);
+  const [logoModalOpen, setLogoModalOpen] = useState(false);
   
   // Theme state: dark or light (defaults to system preference or saved preference)
   const [theme, setTheme] = useState(() => {
@@ -115,6 +117,7 @@ export function App() {
       <Navigation
         activeSection={activeSection}
         onNavigate={handleNavigate}
+        onOpenLogo={() => setLogoModalOpen(true)}
         theme={theme}
         onToggleTheme={toggleTheme}
       />
@@ -127,10 +130,19 @@ export function App() {
         />
         <About />
         <Works onSelectProject={handleSelectProject} />
-        <Contact onScrollTop={handleScrollTop} />
+        <Contact
+          onScrollTop={handleScrollTop}
+          onOpenLogo={() => setLogoModalOpen(true)}
+        />
       </main>
 
-      {/* Full-Screen Animated Case Study Modal */}
+      {/* Enlarged Brand Logo Pop-up Modal */}
+      <LogoModal
+        isOpen={logoModalOpen}
+        onClose={() => setLogoModalOpen(false)}
+      />
+
+      {/* Full-Screen Animated Project Modal */}
       {selectedProject && (
         <CaseStudyModal
           project={selectedProject}

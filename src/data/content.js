@@ -152,7 +152,7 @@ export const profileData = {
       color: "sticky-sky"
     },
     {
-      name: "Email (Gmail)",
+      name: "Gmail · prathyaya.mv@nift.ac.in",
       url: "mailto:prathyaya.mv@nift.ac.in",
       icon: "Mail",
       color: "sticky-yellow"
@@ -808,53 +808,124 @@ export const projectsData = [
     categoryLabel: "3D CAD & SIMULATION",
     title: "CLO 3D: DIGITAL SIMULATION",
     subtitle: "Virtual Prototyping & Avatar Draping",
-    tagline: "3D Garment Simulation, digital draping, and virtual runway prototyping",
+    tagline: "3D garment simulation, pattern assembly, and virtual eveningwear prototyping",
     folderTabColor: "mustard",
     folderTextColor: "ink",
-    badge: "Ongoing Research",
-    isComingSoon: true,
+    badge: "3D CAD & Simulation",
     thumbnail: "/images/clo3d/thumbnail.jpg",
-    thumbnailAlt: "CLO 3D virtual simulation placeholder thumbnail",
-    overview: "Currently exploring advanced 3D virtual prototyping, digital fabric physics simulation, tension/strain heat maps, and animated avatar draping in CLO 3D. Eliminating physical sample waste through photorealistic digital twins.",
+    thumbnailAlt: "CLO 3D virtual simulation of burgundy halter-neck evening gown with thigh slit",
+    overview: "End-to-end 3D digital garment development and virtual prototyping in CLO 3D. Starting from design conceptualisation and front-and-back fashion flat illustrations, 2D pattern pieces were drafted, refined, virtually sewn, and simulated on a 3D avatar using Double Knit Rib fabric properties to evaluate fit, drape, open-back contour, and slit alignment.",
     meta: {
       type: "3D Apparel Simulation",
-      tools: "CLO 3D, Blender, Digital Textile Shader",
-      focus: "Avatar Fitting, Fabric Particle Distance, Dynamic Drape",
-      year: "2024–2025 / In Progress"
-    }
+      tools: "CLO 3D (v2026), Digital Flat Illustration, 2D/3D Pattern Drafting",
+      focus: "Virtual Sewing, Fabric Physics, Fit & Silhouette Evaluation",
+      year: "2026 / Completed"
+    },
+    statNotes: [
+      { value: "8-Stage", label: "Concept to 3D Render" },
+      { value: "Double Knit", label: "Rib Fabric Simulation" },
+      { value: "360°", label: "Front, Side & Back Views" },
+      { value: "Zero Waste", label: "Digital Prototyping" }
+    ],
+    focusTags: [
+      "CLO 3D Simulation",
+      "Fashion Illustration",
+      "2D Pattern Assembly",
+      "Halter Evening Gown",
+      "Virtual Avatar Fitting"
+    ],
+    process: [
+      {
+        step: 1,
+        title: "Design Conceptualisation",
+        description: "Selecting the garment design and identifying its silhouette, style and design elements."
+      },
+      {
+        step: 2,
+        title: "Fashion Illustration",
+        description: "Developing the initial garment sketch with front and back views, detailing the neckline, waistline, silhouette and slit."
+      },
+      {
+        step: 3,
+        title: "Pattern Development",
+        description: "Drafting and developing 2D garment pattern pieces based on the finalised design."
+      },
+      {
+        step: 4,
+        title: "Pattern Modification & Refinement",
+        description: "Refining pattern shapes, incorporating design details and ensuring proper pattern alignment."
+      },
+      {
+        step: 5,
+        title: "Virtual Garment Assembly",
+        description: "Arranging the developed pattern pieces and establishing sewing connections in CLO 3D."
+      },
+      {
+        step: 6,
+        title: "Fabric Application",
+        description: "Applying the selected fabric properties and material to the garment."
+      },
+      {
+        step: 7,
+        title: "3D Garment Simulation",
+        description: "Simulating the garment on a virtual avatar to achieve the intended fit, shape and silhouette."
+      },
+      {
+        step: 8,
+        title: "Final Garment Visualisation",
+        description: "Evaluating and presenting the completed virtual garment through front, side and back views."
+      }
+    ],
+    gallery: [
+      {
+        type: "final",
+        title: "Final Garment Visualisation — Front View",
+        caption: "3D rendered front view showing halter neckline, contoured torso fit, and thigh-high side slit",
+        src: "/images/clo3d/render-front.jpg",
+        aspect: "3:4",
+        alt: "CLO 3D front view render of burgundy halter-neck gown with side slit"
+      },
+      {
+        type: "final",
+        title: "Final Garment Visualisation — Side Profile",
+        caption: "Side profile render highlighting body-skimming posture, halter strap line, and floor-length drape",
+        src: "/images/clo3d/render-side.jpg",
+        aspect: "3:4",
+        alt: "CLO 3D side profile render of burgundy halter-neck gown"
+      },
+      {
+        type: "final",
+        title: "Final Garment Visualisation — Back View",
+        caption: "Back view render showcasing the low open back, neckband closure, and flared floor hem",
+        src: "/images/clo3d/render-back.jpg",
+        aspect: "3:4",
+        alt: "CLO 3D back view render of open-back halter gown"
+      },
+      {
+        type: "simulation",
+        title: "CLO 3D Simulation Workspace",
+        caption: "Split 3D avatar drape & 2D pattern workspace with Double Knit Rib material properties in Object Browser",
+        src: "/images/clo3d/workspace-simulation.jpg",
+        aspect: "16:9",
+        alt: "CLO 3D workspace showing 3D simulation, 2D pattern window, and fabric properties"
+      },
+      {
+        type: "cad",
+        title: "2D Pattern Development & Refinement",
+        caption: "CLO 3D 2D pattern pieces: collar band, halter front bodice, low-cut back bodice, and slit skirt panels",
+        src: "/images/clo3d/pattern-2d.jpg",
+        aspect: "4:5",
+        alt: "2D pattern layout in CLO 3D with notches and skirt slit line"
+      },
+      {
+        type: "illustration",
+        title: "Fashion Illustration — Front & Back Views",
+        caption: "Initial flat garment illustration detailing the halter neckline, V-waist seam, open back, and side slit",
+        src: "/images/clo3d/illustration-flat.jpg",
+        aspect: "3:4",
+        fit: "contain",
+        alt: "Fashion flat illustration of halter-neck gown front and back views"
+      }
+    ]
   }
 ];
-
-// ============================================
-// GITHUB PAGES IMAGE PATH FIX
-// Automatically fixes ALL portfolio images
-// ============================================
-
-function fixImagePaths(data) {
-  if (Array.isArray(data)) {
-    data.forEach((item, index) => {
-      data[index] = fixImagePaths(item);
-    });
-    return data;
-  }
-
-  if (data !== null && typeof data === "object") {
-    Object.keys(data).forEach((key) => {
-      data[key] = fixImagePaths(data[key]);
-    });
-    return data;
-  }
-
-  if (
-    typeof data === "string" &&
-    data.startsWith("/images/")
-  ) {
-    return `${import.meta.env.BASE_URL}${data.slice(1)}`;
-  }
-
-  return data;
-}
-
-// Fix every image in the portfolio
-fixImagePaths(profileData);
-fixImagePaths(projectsData);

@@ -8,6 +8,7 @@ export function Img({
   src,
   alt = 'Portfolio image',
   aspect = '4:5',
+  fit = 'cover',
   className = '',
   imgClassName = '',
   onClick,
@@ -35,7 +36,7 @@ export function Img({
   return (
     <div
       onClick={onClick}
-      className={`relative w-full ${aspectClass} overflow-hidden bg-[#e8e4d9] ${onClick ? 'cursor-pointer' : ''} ${className}`}
+      className={`relative w-full ${aspectClass} overflow-hidden bg-zinc-100 dark:bg-zinc-900 ${onClick ? 'cursor-pointer' : ''} ${className}`}
     >
       {!hasError ? (
         <img
@@ -45,7 +46,7 @@ export function Img({
           decoding="async"
           onLoad={() => setIsLoaded(true)}
           onError={() => setHasError(true)}
-          className={`w-full h-full object-cover transition-opacity duration-300 ${
+          className={`w-full h-full ${fit === 'contain' ? 'object-contain' : 'object-cover'} transition-opacity duration-300 ${
             isLoaded ? 'opacity-100' : 'opacity-0'
           } ${imgClassName}`}
         />
